@@ -5,6 +5,7 @@ Github already sends announcements to subs/watchers
 
 Releases: Announced to all locations:
 
+* Facebook
 * Discord
 * Reddit
 * Battletech Boards
@@ -33,7 +34,8 @@ This list is straight forward, who is responsible for posting to what locations 
 | Community | Announcer |
 | ------------- | ------------- |
 | Discord | ??? |
-| Reddit | ??? |
+| Facebook | ??? |
+| Reddit | Insaniac99 |
 | Battletech Boards | Notsonoble |
 | Megamek Boards | ??? |
 | Sarna Boards | ??? |
