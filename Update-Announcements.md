@@ -10,7 +10,9 @@ Releases: Announced to all locations:
 * Battletech Boards
 * Megamek Boards
 * Sarna Boards
+* Mastodon/Fediverse
 * _add to this list if there are other places you think should be announced_
+
 
 Release Candidates: Announced to all locations highlighted as a RC with a request for final bug reports:
 
@@ -35,4 +37,4 @@ This list is straight forward, who is responsible for posting to what locations 
 | Battletech Boards | Notsonoble |
 | Megamek Boards | ??? |
 | Sarna Boards | ??? |
-
+| Mastodon/Fediverse | Notsonoble |
