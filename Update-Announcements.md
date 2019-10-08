@@ -40,3 +40,4 @@ This list is straight forward, who is responsible for posting to what locations 
 | Megamek Boards | ??? |
 | Sarna Boards | ??? |
 | Mastodon/Fediverse | Notsonoble |
+| solarisskunkwerks.com | Skyhigh / Maelwys |
